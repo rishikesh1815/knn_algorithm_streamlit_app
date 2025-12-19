@@ -1,5 +1,3 @@
-required libraries and packages :
-
 streamlit
 numpy
 scikit-learn
